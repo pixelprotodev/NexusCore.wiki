@@ -86,5 +86,5 @@ settings:
 
 ## 🧾 License
 
-This project is provided under the terms outlined in the [LICENSE](./LICENSE.txt) file.  
+This project is provided under the terms outlined in the [LICENSE](https://github.com/SergeantFuzzy/NexusCore/blob/main/LICENSE.txt) file.  
 © 2025 **NexusCore** by Sergeant Fuzzy — all rights reserved.
